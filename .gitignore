@@ -1,0 +1,23 @@
+# Compiled output
+/target/
+/build/
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Log files
+*.log
+/logs/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+
+# Environment files
+.env
