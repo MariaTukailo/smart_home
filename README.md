@@ -1,1 +1,6 @@
-Smart Home - это проект про умный дом, созданный Машей и Катей
+#Smart Home 
+Is a training project that will explore technologies for creating a smart home.
+
+---
+
+
