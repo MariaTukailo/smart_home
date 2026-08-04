@@ -1,0 +1,4 @@
+package com.example.smarthome.security;
+
+public class JwtService {
+}
